@@ -195,6 +195,34 @@
   <a href="#offer" class="btn js-scroll">See everything included ↓</a>
 </div></section>
 
+<style>
+#calc-sec .calc{max-width:520px;margin:18px auto;background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:22px 22px 24px}
+#calc-sec .calc label{display:flex;justify-content:space-between;align-items:center;font-family:var(--sans);color:var(--ink-2);font-weight:600;margin:16px 0 6px;font-size:.98rem}
+#calc-sec .calc label b{color:var(--terra);font-size:1.15em}
+#calc-sec .calc input[type=range]{width:100%;accent-color:var(--terra);height:26px}
+#calc-sec .calc-out{margin-top:22px;text-align:center;background:var(--sage-soft);border-radius:14px;padding:20px}
+#calc-sec .co-l{font-family:var(--sans);color:var(--ink-2);font-size:.95rem}
+#calc-sec .co-big{font-family:var(--head);color:var(--sage-d);font-size:2.7rem;line-height:1.05;margin:4px 0}
+#calc-sec .co-big small{font-size:1rem;color:var(--ink-3);font-family:var(--sans)}
+#calc-sec .co-yr{font-family:var(--sans);color:var(--ink-2);font-weight:600;margin-top:2px}
+</style><section class="soft" id="calc-sec"><div class="w">
+  <h2 class="center">How much could you make?</h2>
+  <p class="center lead">It costs about <b>$0.40</b> to print one. People pay <b>$15&ndash;$20</b>. Move the sliders and see.</p>
+  <div class="calc">
+    <label>Calendars you sell per week <b><span id="cvW">10</span></b></label>
+    <input id="cW" type="range" min="1" max="40" value="10" aria-label="Calendars per week">
+    <label>Price per calendar <b>$<span id="cvP">18</span></b></label>
+    <input id="cP" type="range" min="10" max="30" value="18" aria-label="Price per calendar">
+    <div class="calc-out">
+      <div class="co-l">You&rsquo;d make about</div>
+      <div class="co-big"><span id="cMo">$770</span><small>/month</small></div>
+      <div class="co-yr">&asymp; <span id="cYr">$9,240</span> a year</div>
+    </div>
+  </div>
+  <p class="center cap">Rough estimate after ~$0.40 printing cost. No machines, no inventory, no shipping.</p>
+  <a href="https://buy.stripe.com/28E8wP0Pt2Ytg9V0W1fMA17" class="btn js-buy">I want to start &rarr;<small>&#9889; Instant access &middot; One-time payment</small></a>
+</div></section>
+<script>(function(){var W=document.getElementById('cW'),P=document.getElementById('cP');if(!W||!P)return;function f(n){return '$'+Math.round(n).toLocaleString('en-US');}function upd(){var w=+W.value,p=+P.value;document.getElementById('cvW').textContent=w;document.getElementById('cvP').textContent=p;var mo=w*(p-0.4)*4.3;document.getElementById('cMo').textContent=f(mo);document.getElementById('cYr').textContent=f(mo*12);}W.addEventListener('input',upd);P.addEventListener('input',upd);upd();})();</script>
 <section id="offer"><div class="w">
   <div class="card">
     <img class="" src="1795104559207_sb-offer-449463fa.webp" alt="2027 Stackable Desk Calendars — every design, the Studio and all bonuses" loading="lazy">
